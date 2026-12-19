@@ -1,5 +1,5 @@
 variable "project" {
-  default = "roboshop-dev"
+  default = "roboshop"
 }
 
 variable "environment" {
@@ -19,7 +19,7 @@ variable "blue_version" {
 }
 
 variable "enable_green" {
-  default = false
+  default = true
 }
 
 variable "green_version" {
