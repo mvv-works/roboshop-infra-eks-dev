@@ -1,5 +1,5 @@
 variable "project" {
-  default = "roboshop-dev"
+  default = "roboshop"
 }
 
 variable "environment" {
